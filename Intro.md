@@ -8,4 +8,4 @@ The `mpi-action-framework` is intended to simplify the maintenance and developme
 # Rationale
 Writing applications using MPI can be a cumbersome task, particularly when it comes to debugging, ensuring things are property synchronized, and generally understanding the flow of a code. Object-oriented programming allows for expressive means to demonstrate code intent and flow. `maf` utilizes OOP principles to simplify applications using MPI.
 
-At a very high level, `maf` helps to manage state.
+At a very high level, `maf` helps to manage state during execution, and between steps.
